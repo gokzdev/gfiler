@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>GFILER v0.4 — Documents. Simplified.</title>
+  <meta name="description" content="GFILER is a free, offline Windows desktop document toolkit. Convert Office files, merge, split, compress, rotate PDFs and more. A GOKZ Creation.">
+  <link rel="icon" type="image/png" href="assets/gfiler-icon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#">
+      <img src="assets/gfiler-icon.png" alt="GFILER icon" class="brand-icon">
+      <span>GFILER<span class="dot">.</span></span>
+    </a>
+    <span class="top-note">WINDOWS DESKTOP · v0.4</span>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <p class="eyebrow">A GOKZ CREATION · FREE &amp; OFFLINE</p>
+      <h1>Documents.<br><span>Simplified.</span></h1>
+      <p class="sub">
+        GFILER is a free, offline Windows desktop toolkit to convert, merge, split, compress,
+        and manage your documents — with zero accounts, zero watermarks, and zero cloud uploads.
+      </p>
+
+      <div class="cta-row">
+        <a id="setupDownloadBtn" class="btn-primary" href="https://github.com/YOUR_USERNAME/gfiler/releases/latest/download/GFILER-Setup.exe" download>
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+            <polyline points="7 10 12 15 17 10"/>
+            <line x1="12" y1="15" x2="12" y2="3"/>
+          </svg>
+          <span>Get GFILER for Windows</span>
+          <span class="btn-badge">GFILER-Setup.exe</span>
+        </a>
+
+        <a id="portableDownloadBtn" class="btn-secondary" href="https://github.com/YOUR_USERNAME/gfiler/releases/latest/download/GFILER-Portable.zip" download>
+          <span>Portable USB (.zip)</span>
+        </a>
+      </div>
+      <p class="meta-note">Windows 10 / 11 (64-bit) · 100% Offline · No Sign-Up Required</p>
+    </section>
+
+    <section class="card-panel">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">ALL 12 TOOLS INCLUDED</p>
+          <h2>What GFILER Can Do</h2>
+        </div>
+        <span class="status"><i></i> READY OFFLINE</span>
+      </div>
+
+      <div class="feature-groups">
+        <div class="group-box">
+          <h3>Convert to PDF</h3>
+          <ul>
+            <li><strong>Word to PDF</strong> — DOCX documents</li>
+            <li><strong>Excel to PDF</strong> — XLSX spreadsheets</li>
+            <li><strong>PowerPoint to PDF</strong> — PPTX decks</li>
+            <li><strong>Images to PDF</strong> — JPG &amp; PNG</li>
+          </ul>
+        </div>
+
+        <div class="group-box">
+          <h3>PDF Tools</h3>
+          <ul>
+            <li><strong>Merge PDF</strong> — Combine &amp; reorder PDFs</li>
+            <li><strong>Split PDF</strong> — Extract custom page ranges</li>
+            <li><strong>Compress PDF</strong> — Reduce file size</li>
+            <li><strong>Rotate PDF</strong> — 90°, 180° or 270°</li>
+            <li><strong>PDF to Images</strong> — Export pages as PNG ZIP</li>
+          </ul>
+        </div>
+
+        <div class="group-box">
+          <h3>PDF to Office</h3>
+          <ul>
+            <li><strong>PDF to Word</strong> — Editable DOCX</li>
+            <li><strong>PDF to Excel</strong> — Extract tables to XLSX</li>
+            <li><strong>PDF to PowerPoint</strong> — Slide deck PPTX</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="highlights">
+      <article class="mini-card">
+        <span class="mini-tag">PRIVATE</span>
+        <h3>100% Local Processing</h3>
+        <p>Every file stays on your PC. GFILER runs its own local engine on <code>127.0.0.1</code> and cleans up temporary files automatically.</p>
+      </article>
+      <article class="mini-card">
+        <span class="mini-tag">FREE FOREVER</span>
+        <h3>No Limits or Watermarks</h3>
+        <p>No login, no subscriptions, no paid APIs, and no watermarks on your exported documents.</p>
+      </article>
+      <article class="mini-card">
+        <span class="mini-tag">CREATOR</span>
+        <h3>A GOKZ Creation</h3>
+        <p>Designed and built by <strong>Gokul (GOKZ)</strong> as a clean, fast alternative to cluttered online converters. LibreOffice is optional for Office-to-PDF.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer>GFILER v0.4 <span>·</span> A GOKZ CREATION</footer>
+
+  <script>
+    // Optional: set explicit URLs here if you host files outside GitHub Releases.
+    const CUSTOM_SETUP_URL = "";
+    const CUSTOM_PORTABLE_URL = "";
+
+    (function () {
+      const setupBtn = document.getElementById("setupDownloadBtn");
+      const portableBtn = document.getElementById("portableDownloadBtn");
+
+      if (CUSTOM_SETUP_URL) {
+        setupBtn.href = CUSTOM_SETUP_URL;
+      } else if (window.location.hostname.endsWith(".github.io")) {
+        const user = window.location.hostname.split(".")[0];
+        const parts = window.location.pathname.split("/").filter(Boolean);
+        if (user && parts.length > 0) {
+          const repo = parts[0];
+          setupBtn.href = `https://github.com/${user}/${repo}/releases/latest/download/GFILER-Setup.exe`;
+          portableBtn.href = `https://github.com/${user}/${repo}/releases/latest/download/GFILER-Portable.zip`;
+        }
+      }
+      if (CUSTOM_PORTABLE_URL) {
+        portableBtn.href = CUSTOM_PORTABLE_URL;
+      }
+    })();
+  </script>
+</body>
+</html>
