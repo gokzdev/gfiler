@@ -12,3 +12,5 @@
    - Release title: `GFILER v0.4`
    - Upload your built **`GFILER-Setup.exe`** and **`GFILER-Portable.zip`** (keeping those exact filenames) and click **Publish release**.
 5. Open `https://<your-github-username>.github.io/<repo-name>/` — the **Get GFILER for Windows** button will automatically link to your latest GitHub Release `GFILER-Setup.exe` and download it on click!
+
+
